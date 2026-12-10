@@ -5,18 +5,26 @@
 - **Flushing, Queens**
 - **Hartsdale, Westchester**
 
-The exact pickup time and spot are set by message when an order is ready. Don't publish
-a street address on the site.
+Pickups are on **weekday evenings and weekends** (confirmed Nov 17, 2026). The exact
+time and spot are set by message when an order is ready. Don't publish a street address
+on the site.
 
-## Local delivery ($10)
+## Local delivery
 
-- Queens, Brooklyn, Manhattan, the Bronx and Staten Island
-- Westchester County
-- Long Island
-- Northern New Jersey
+Confirmed Nov 17, 2026:
 
-The exact delivery radius isn't set yet; the site says "local delivery across NYC,
-Westchester, Long Island and northern New Jersey."
+| Area | Delivery fee |
+| --- | --- |
+| Queens | $10 |
+| Westchester County | $10 |
+| Brooklyn, Manhattan, the Bronx, Staten Island | $20 or quoted |
+| Long Island | $20 or quoted |
+| Northern New Jersey | $20 or quoted |
+
+The pages still say "$10 local delivery" across NYC, Westchester, Long Island and northern
+New Jersey. That's out of date; see [page-todo.md](page-todo.md).
+When to charge $20 and when to quote isn't fixed yet, so the pages should say
+"$20 or quoted" for areas outside Queens and Westchester.
 
 ## Shipping
 

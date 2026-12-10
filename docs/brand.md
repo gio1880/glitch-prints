@@ -29,3 +29,18 @@
 - Plain, friendly and specific: prices, turnaround and pickup up front.
 - Talk to the buyer ("you"), short sentences, no jargon.
 - Honest: real photos, real reviews, no claims we can't back up.
+- Say "black, white, colored or mirror acrylic", never "clear acrylic". The laser can't
+  cut clear acrylic.
+- The About page names no one. Say "a NYC STEM teacher and maker".
+
+## Photos
+
+- Real photos of real GlitchPrints work only. No AI-generated images, renders or mockups
+  presented as products.
+- No other companies' characters or logos (for example, no Pokémon prints), even if we
+  printed them.
+- Which old photos are usable is listed in [business.md](business.md#photos).
+
+## Social
+
+Instagram and TikTok: **@glitchprints**.

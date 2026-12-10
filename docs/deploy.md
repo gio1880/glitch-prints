@@ -3,6 +3,13 @@
 Host: **GitHub Pages**, serving the `website` branch from the root. Free for a public
 repo, no card needed. Domain: **glitchprints.com**, registered at Namecheap.
 
+## Status (Nov 17, 2026)
+
+Not live yet. The owner wants to go live **after** the page fixes from the Nov 17 owner
+interview (acrylic wording, new prices, the Black Friday cap, delivery fees), and before
+Black Friday on Nov 27. After launch, set up a Google Business Profile as a service-area
+business with no public address.
+
 ## First-time setup (repo owner)
 
 1. GitHub: repo **Settings > Pages**. Source: **Deploy from a branch**, branch `website`,

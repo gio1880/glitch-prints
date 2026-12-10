@@ -4,3 +4,10 @@ npm-debug.log*
 
 # Customer inquiries contain personal contact details. Never commit these.
 data/
+
+# Owner-only notes: costs, margins, suppliers, registration, personal details. Never commit.
+private/
+
+# Print files (STL/3MF) gathered from Downloads. Large, and some designs may carry
+# download licenses; keep them out of the public repo.
+print-files/

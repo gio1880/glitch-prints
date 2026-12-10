@@ -40,8 +40,33 @@ GlitchPrints is its own business. Don't mix it with any other program or brand.
 - **Deploys:** GitHub Pages serves this branch from the root. Don't touch the `main`
   branch (an older Render site), `CNAME`, DNS or Pages settings unless asked.
 
+## Confirmed by the owner (Nov 17, 2026)
+
+Details are in the docs; the short version:
+
+- One-person shop, selling since 2026. The About page names no one ("a NYC STEM teacher
+  and maker"); the story is a hobby that turned into a shop.
+- Payment: 50% deposit after the proof, the rest at pickup. Zelle, Venmo, Cash App, cash
+  or a Stripe card link. The site takes no payments.
+- The laser is a 40 W+ diode: **no clear acrylic**, only black, white, colored or mirror.
+- New prices for ornaments, signs, NFC stands and one-off prints are in `docs/pricing.md`
+  but not on the pages yet. Black Friday is capped at 25 orders, not 75.
+- Delivery is $10 in Queens and Westchester only; $20 or quoted elsewhere.
+- Real photos: only `PRODUCTS/` on `main`. No AI images, no Pokémon prints.
+- Pending page changes are in [docs/page-todo.md](docs/page-todo.md).
+
 ## Still unconfirmed
 
-- Prices for ornaments, acrylic signs and NFC review stands (quoted per job for now).
-- Laser cutter model and bed size, and the Anycubic printer model.
-- Shop photos, owner bio and real customer reviews (placeholders on the pages).
+- Exact laser model and bed size (a 40 W+ Creality, Atomstack or similar diode).
+- When delivery outside Queens and Westchester is $20 and when it's quoted.
+- Shipping prices.
+- Photos of clickers and laser work (none yet), and a shop photo.
+- Real customer reviews (none yet).
+- Google Business Profile (wanted, not set up).
+- Licenses for downloaded print models: check before selling or showing a design.
+
+Print files (STL, 3MF) live in `models/` on the `main` branch, not on `website`. A local
+copy is extracted to the gitignored `print-files/models/` folder.
+
+Private notes (business registration and other personal details) live in the gitignored
+`private/` folder. Never move them into tracked files.
